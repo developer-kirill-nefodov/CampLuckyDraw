@@ -3,6 +3,10 @@
 An offline, projector-ready **random winner picker by photos** for a summer camp.
 Runs entirely in the browser — no server, no database, no internet, no accounts.
 
+### ▶️ [Open the live app](https://developer-kirill-nefodov.github.io/CampLuckyDraw/)
+
+`https://developer-kirill-nefodov.github.io/CampLuckyDraw/`
+
 ---
 
 ## Overview
