@@ -18,7 +18,7 @@ export const translations = {
     'controls.rolling': 'Drawing…',
 
     'stage.loadFirst.title': 'Upload photos first',
-    'stage.loadFirst.subtitle': "Open settings and choose the participants' photos",
+    'stage.loadFirst.subtitle': 'Open settings and choose the participants\' photos',
     'stage.allWon.title': 'Everyone has already won',
     'stage.allWon.subtitle': 'Reset the winners in settings to start over',
     'stage.ready.title': 'Ready for the draw!',
